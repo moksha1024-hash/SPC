@@ -1,0 +1,2 @@
+Aim: Write a menu driven C program to show the use of inbuilt string functions like strlen, 
+strcat, strcpy, strcmp, strrev etc.  
